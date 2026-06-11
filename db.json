@@ -1,0 +1,29 @@
+{
+  "users": {
+    "8214590613": {
+      "nick": "THAHKYOU200",
+      "username": "@xonikggs",
+      "country": "Украина",
+      "clubs": "Ман Юнайтед",
+      "value": "1000000000000000000000"
+    }
+  },
+  "partners": [],
+  "free_agents": [
+    {
+      "user_id": 8214590613,
+      "nick": "THAHKYOU200",
+      "username": "@xonikggs",
+      "pros": "я крутой короче и гоат !",
+      "country": "Украина"
+    },
+    {
+      "user_id": 8214590613,
+      "nick": "THAHKYOU200",
+      "username": "@xonikggs",
+      "pros": "я крутой крсат",
+      "country": "Украина"
+    }
+  ],
+  "admin_id": null
+}
